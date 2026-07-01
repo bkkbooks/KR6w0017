@@ -1,0 +1,336 @@
+canonical_identifier: bkk:krp/KR6w0017/D/v1
+canonical_location: https://kanripo.org/bkk/KR6w0017/D/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經四依解
+  identifiers:
+    krp: KR6w0017
+    cbeta: D17n8862
+    cbeta_old_id: D17n8862
+    authorityid: CA0008016
+    json_key: D8862
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D17/D17n8862.xml
+    old_id: D17n8862
+  edition:
+    short: D
+assets:
+  parts:
+  - {seq: 0, filename: KR6w0017_000-D.yaml, hash: 'sha256:499cd230c6697f225c76d25919407cd90cfbb0c0bc6cc5ffd54f7a5e33bd2e86'}
+  - {seq: 1, filename: KR6w0017_001-D.yaml, hash: 'sha256:6ac6fb893f87ecf36014720664f8f9307b846a6ba13686c9e6a7cbf3eaa22eae'}
+  - {seq: 2, filename: KR6w0017_002-D.yaml, hash: 'sha256:a47bb2907b49abb53449169aaa57341d3d1751cbf4202f02e7a8ff2e4b09b903'}
+  - {seq: 3, filename: KR6w0017_003-D.yaml, hash: 'sha256:dee0c11066acf9c7d8ab88ee4df200b300d95be4f4ca4cc72a584a360a2b9907'}
+  - {seq: 4, filename: KR6w0017_004-D.yaml, hash: 'sha256:14f577ac6a53c4e0949c7f2d07db5468d953ad43ba48c08ccef114a69b3edb4e'}
+  - {seq: 5, filename: KR6w0017_005-D.yaml, hash: 'sha256:6c9bf7c9553dbf1910ec227c500f5c64a688d16ee203710bf8b43dea9703d394'}
+  - {seq: 6, filename: KR6w0017_006-D.yaml, hash: 'sha256:0fb2a283d2b78bb1a88847a11fa18611d11756e33f934a20e58afccdc489b65c'}
+  - {seq: 7, filename: KR6w0017_007-D.yaml, hash: 'sha256:ed26a6b013a36a8d57cfdc78337744695740fe82ea669768d05bee1398bdd9bd'}
+  - {seq: 8, filename: KR6w0017_008-D.yaml, hash: 'sha256:6fad261dcac1f776c8d86d87d75255735b580fd12f2a664353a79d9810130ca7'}
+  - {seq: 9, filename: KR6w0017_009-D.yaml, hash: 'sha256:963a6d23bbcbe7874182f694ab61a22a0ae92f8c3cb8f0446ffbd995b42db800'}
+  - {seq: 10, filename: KR6w0017_010-D.yaml, hash: 'sha256:b8b454374964971e691a71b28428b38e351f3a22e43409cc6e3c8488ebf65db3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6w0017_000-D.markers.yaml, hash: 'sha256:d9a85adc988068aa4c4123521d41d6a9979b50983d0a6175a6e70cdc451c4d73'}
+  - {seq: 1, role: markers, filename: assets/KR6w0017_001-D.markers.yaml, hash: 'sha256:8498422719b014d1a01c2e14f17aa3a9c1607624efa9447c4cb24c75aae1cc1d'}
+  - {seq: 2, role: markers, filename: assets/KR6w0017_002-D.markers.yaml, hash: 'sha256:0af9821d62b08f01724121d834e9be167adf2fd2c665f4599f9d4e57bf148504'}
+  - {seq: 3, role: markers, filename: assets/KR6w0017_003-D.markers.yaml, hash: 'sha256:f66c042b06d585761031371f7dc26ebaab8084bbd0610beec299e64f94edafcb'}
+  - {seq: 4, role: markers, filename: assets/KR6w0017_004-D.markers.yaml, hash: 'sha256:387071813eb7ff0695d18cf0d5bf0cad08e2058331b682d64bd23080757e802b'}
+  - {seq: 5, role: markers, filename: assets/KR6w0017_005-D.markers.yaml, hash: 'sha256:52a615ca9c2a20b32200be33817d737ac6d434f6977ab96b59308e07a29b5486'}
+  - {seq: 6, role: markers, filename: assets/KR6w0017_006-D.markers.yaml, hash: 'sha256:a10eb4936576bb67283aef7b563388ae6f6558c1818e81c76ffb877ec1427406'}
+  - {seq: 7, role: markers, filename: assets/KR6w0017_007-D.markers.yaml, hash: 'sha256:5e0ce2370d1705af72b98d7fe0ca1e85ea2f37f2d3ecc0d4e04a64b3fa9dc93f'}
+  - {seq: 8, role: markers, filename: assets/KR6w0017_008-D.markers.yaml, hash: 'sha256:488b338b4f3ed954c55e11e2703b2c84b5fb199da29bbba116ae55010ff68fe9'}
+  - {seq: 9, role: markers, filename: assets/KR6w0017_009-D.markers.yaml, hash: 'sha256:07a3b7f29743212a628f7fce637a1a66ffc9406e2f9e7e9604e06be73cfe49aa'}
+  - {seq: 10, role: markers, filename: assets/KR6w0017_010-D.markers.yaml, hash: 'sha256:318f977036e9dd84161ef47a2fcc25564ab8541ac534eec84fde733f35c43c79'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6w0017_D_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0017_D_000-mulu-2
+    span:
+    - front
+    - 1370
+    - 1370
+  label: 懸敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0017_D_000-mulu-3
+    span:
+    - front
+    - 1469
+    - 1469
+  label: 一教起因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0017_D_000-mulu-4
+    span:
+    - front
+    - 5619
+    - 5619
+  label: 二决定說時
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0017_D_000-mulu-5
+    span:
+    - front
+    - 7068
+    - 7068
+  label: 三藏乘分教
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0017_D_000-mulu-6
+    span:
+    - front
+    - 8881
+    - 8881
+  label: 四義理幽深
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0017_D_000-mulu-7
+    span:
+    - front
+    - 9732
+    - 9732
+  label: 五所被機宜
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0017_D_000-mulu-8
+    span:
+    - front
+    - 10864
+    - 10864
+  label: 六能詮體性
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0017_D_000-mulu-9
+    span:
+    - front
+    - 11737
+    - 11737
+  label: 七宗趨通別
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6w0017_D_000-mulu-10
+    span:
+    - front
+    - 12588
+    - 12588
+  label: 八會明譯釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0017_D_001-juan-start
+    span:
+    - body
+    - 0
+    - 24353
+  label: '大佛頂如來密因脩證了義諸菩󷨊萬行首楞嚴
+
+    經四依觧卷第一'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0017_D_001-mulu-1
+    span:
+    - body
+    - 13
+    - 13
+  label: 釋文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0017_D_001-mulu-2
+    span:
+    - body
+    - 13
+    - 13
+  label: 九總釋名題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0017_D_001-mulu-3
+    span:
+    - body
+    - 1825
+    - 1825
+  label: 十別觧文義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0017_D_001-mulu-4
+    span:
+    - body
+    - 1845
+    - 1845
+  label: 初序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0017_D_001-mulu-5
+    span:
+    - body
+    - 7048
+    - 7048
+  label: 二正宗分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6w0017_D_002-juan-start
+    span:
+    - body
+    - 0
+    - 32356
+  label: '大佛頂如來密因脩證了義諸菩󷨊萬行首楞嚴
+
+    經四依觧卷第二'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0017_D_003-juan-start
+    span:
+    - body
+    - 0
+    - 26672
+  label: '大佛頂如來密因修證了義諸菩󷨊萬行首楞嚴
+
+    經四依觧卷第三'
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6w0017_D_004-juan-start
+    span:
+    - body
+    - 0
+    - 42084
+  label: '大佛頂如來密因脩證了義諸菩󷨊萬行首楞嚴
+
+    經四依觧卷第四'
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6w0017_D_005-juan-start
+    span:
+    - body
+    - 0
+    - 26481
+  label: '大佛頂如來密因修證了義諸菩󷨊萬行首楞嚴
+
+    經四依觧卷第五'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6w0017_D_006-juan-start
+    span:
+    - body
+    - 0
+    - 41268
+  label: '大佛頂如來密因脩證了義諸菩󷨊萬行首楞嚴
+
+    經四依觧卷第六'
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6w0017_D_007-juan-start
+    span:
+    - body
+    - 0
+    - 31826
+  label: '大佛頂如來密因修證了義諸菩󷨊萬行首楞嚴
+
+    經四依解卷第七'
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6w0017_D_008-juan-start
+    span:
+    - body
+    - 0
+    - 47547
+  label: '大佛頂如來密因修證了義諸菩󷨊萬行首楞嚴
+
+    經四依觧卷第八'
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6w0017_D_009-juan-start
+    span:
+    - body
+    - 0
+    - 34996
+  label: '大佛頂如來密因脩證了義諸菩󷨊萬行首楞嚴
+
+    經四依觧卷第九'
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6w0017_D_010-juan-start
+    span:
+    - body
+    - 0
+    - 33368
+  label: '大佛頂如來密因脩證了義諸菩󷨊萬行首楞嚴
+
+    經四依觧卷第十'
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6w0017_D_010-mulu-1
+    span:
+    - body
+    - 29960
+    - 29960
+  label: 三流通分
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6w0017_D_010-mulu-2
+    span:
+    - body
+    - 33118
+    - 33118
+  label: 助刻姓氏
+  type: mulu
+  level: 1
+hash: sha256:82fbf9624c170eec7c81947c09156e7898cc2d9a79a0845d67e1061ad0f4343b
