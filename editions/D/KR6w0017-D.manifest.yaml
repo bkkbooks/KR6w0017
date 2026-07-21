@@ -19,7 +19,7 @@ metadata:
     short: D
 assets:
   parts:
-  - {seq: 0, filename: KR6w0017_000-D.yaml, hash: 'sha256:499cd230c6697f225c76d25919407cd90cfbb0c0bc6cc5ffd54f7a5e33bd2e86'}
+  - {seq: 0, filename: KR6w0017_000-D.yaml, hash: 'sha256:3b9e923e5f36a9882b1e895a1ece46e2ea6f3958406f3167105ee578e58a0cc7'}
   - {seq: 1, filename: KR6w0017_001-D.yaml, hash: 'sha256:6ac6fb893f87ecf36014720664f8f9307b846a6ba13686c9e6a7cbf3eaa22eae'}
   - {seq: 2, filename: KR6w0017_002-D.yaml, hash: 'sha256:a47bb2907b49abb53449169aaa57341d3d1751cbf4202f02e7a8ff2e4b09b903'}
   - {seq: 3, filename: KR6w0017_003-D.yaml, hash: 'sha256:dee0c11066acf9c7d8ab88ee4df200b300d95be4f4ca4cc72a584a360a2b9907'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 9, filename: KR6w0017_009-D.yaml, hash: 'sha256:963a6d23bbcbe7874182f694ab61a22a0ae92f8c3cb8f0446ffbd995b42db800'}
   - {seq: 10, filename: KR6w0017_010-D.yaml, hash: 'sha256:b8b454374964971e691a71b28428b38e351f3a22e43409cc6e3c8488ebf65db3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6w0017_000-D.markers.yaml, hash: 'sha256:d9a85adc988068aa4c4123521d41d6a9979b50983d0a6175a6e70cdc451c4d73'}
+  - {seq: 0, role: markers, filename: assets/KR6w0017_000-D.markers.yaml, hash: 'sha256:f9fc1651e34dd83325c3efa727f12f96912a896635cb92434c2167c512d4deca'}
   - {seq: 1, role: markers, filename: assets/KR6w0017_001-D.markers.yaml, hash: 'sha256:8498422719b014d1a01c2e14f17aa3a9c1607624efa9447c4cb24c75aae1cc1d'}
   - {seq: 2, role: markers, filename: assets/KR6w0017_002-D.markers.yaml, hash: 'sha256:0af9821d62b08f01724121d834e9be167adf2fd2c665f4599f9d4e57bf148504'}
   - {seq: 3, role: markers, filename: assets/KR6w0017_003-D.markers.yaml, hash: 'sha256:f66c042b06d585761031371f7dc26ebaab8084bbd0610beec299e64f94edafcb'}
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0017_D_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0017_D_000-mulu-2
     span:
-    - front
+    - body
     - 1370
     - 1370
   label: 懸敘
@@ -67,7 +67,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0017_D_000-mulu-3
     span:
-    - front
+    - body
     - 1469
     - 1469
   label: 一教起因緣
@@ -77,7 +77,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0017_D_000-mulu-4
     span:
-    - front
+    - body
     - 5619
     - 5619
   label: 二决定說時
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0017_D_000-mulu-5
     span:
-    - front
+    - body
     - 7068
     - 7068
   label: 三藏乘分教
@@ -97,7 +97,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0017_D_000-mulu-6
     span:
-    - front
+    - body
     - 8881
     - 8881
   label: 四義理幽深
@@ -107,7 +107,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0017_D_000-mulu-7
     span:
-    - front
+    - body
     - 9732
     - 9732
   label: 五所被機宜
@@ -117,7 +117,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0017_D_000-mulu-8
     span:
-    - front
+    - body
     - 10864
     - 10864
   label: 六能詮體性
@@ -127,7 +127,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0017_D_000-mulu-9
     span:
-    - front
+    - body
     - 11737
     - 11737
   label: 七宗趨通別
@@ -137,7 +137,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6w0017_D_000-mulu-10
     span:
-    - front
+    - body
     - 12588
     - 12588
   label: 八會明譯釋
@@ -333,4 +333,4 @@ table_of_contents:
   label: 助刻姓氏
   type: mulu
   level: 1
-hash: sha256:82fbf9624c170eec7c81947c09156e7898cc2d9a79a0845d67e1061ad0f4343b
+hash: sha256:77ebd976593d5a6cc031ebebc7853bd856bb3aa2a557a79897b3169592c749d6
